@@ -1,0 +1,13 @@
+body{
+    margin: 30px;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+
+}
+.child-container{
+    border: 2px solid black;
+    padding: 30px;
+}
